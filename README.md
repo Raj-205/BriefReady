@@ -1,6 +1,6 @@
 # BriefReady (BriefMap)
 
-> **Turn messy client messages into evidence-backed project briefs—100% locally in the browser, with zero silent assumptions.**
+> **Turn messy client messages into evidence-backed project briefs—100% locally in the browser, with zero silent assumptions..**
 
 BriefReady is a deterministic, local-first project brief analyzer built for freelancers, agencies, and small product teams. Paste an unstructured WhatsApp message, email, or call note (in English or Hinglish), and BriefReady classifies the project type, evaluates it against a type-specific Decision Map (`Confirmed` / `Unclear` / `Missing`), calculates a weighted Readiness Score, and generates Blocker-first client follow-up questions ready for WhatsApp or Markdown export.
 
