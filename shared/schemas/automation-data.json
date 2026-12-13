@@ -1,0 +1,210 @@
+[
+  {
+    "id": "purpose",
+    "label": "Workflow Goal",
+    "priority": "Blocker",
+    "briefKey": "Goal",
+    "patterns": [
+      "\\b(?:python\\s+)?scraper\\s+for\\s+[^.,\\n]+",
+      "\\b(?:clean\\s+karni\\s+hain|duplicate\\s+hatane)\\b[^.,!?\\n]*",
+      "\\b(automate|automation\\s+for)\\s+[^.,!?\\n]+?(?=\\s+\\b(?:asap|quickly|jaldi|turant|fatafat|by\\s+this|by\\s+next|is\\s+week|agle\\s+hafte)\\b|\\s*,\\s*(?:target|budget|timeline|launch|deadline)\\b|[.,!?\\n]|$)"
+    ],
+    "vague": [
+      "save time",
+      "streamline work"
+    ],
+    "question": "What exact manual task or business workflow are we automating?"
+  },
+  {
+    "id": "errors",
+    "label": "Error Handling & Alerts",
+    "priority": "Important",
+    "briefKey": "Error Handling",
+    "patterns": [
+      "\\b(?:send\\s+)?(?:error|failure)\\s+webhooks?(?:\\s+to\\s+[^.,\\n]+)?",
+      "\\balert\\s+on\\s+failure[^.,\\n]*",
+      "\\b(?:429\\s+retry|retry\\s+on\\s+[^.,\\n]+|slack\\s+alerts?|teams\\s+alerts?|no\\s+downtime|if\\s+it\\s+fails|on\\s+error)\\b[^.,\\n]*"
+    ],
+    "vague": [
+      "reliable",
+      "no errors"
+    ],
+    "question": "What should happen when a step fails or an API times out (retry, alert email, dead-letter sheet)?"
+  },
+  {
+    "id": "trigger",
+    "label": "Trigger & Schedule",
+    "priority": "Blocker",
+    "briefKey": "Trigger",
+    "patterns": [
+      "\\bdaily\\s+\\d{1,2}(?::\\d{2})?\\s*(?:am|pm)(?:\\s*(?:utc|ist|est|pst|gmt))?\\b",
+      "(?<!error\\s)(?<!failure\\s)\\b(?:n8n\\s+)?webhooks?(?:\\s+on\\s+[^.,\\n]+)?",
+      "\\b(when|whenever)\\s+[^.,\\n]+",
+      "\\bevery\\s+(day|week|hour|month)\\b"
+    ],
+    "vague": [
+      "automatically",
+      "in real time"
+    ],
+    "question": "What exact event or schedule should trigger the automation?"
+  },
+  {
+    "id": "input",
+    "label": "Input Data Source",
+    "priority": "Blocker",
+    "briefKey": "Input Source",
+    "patterns": [
+      "\\b(?:from|read(?:ing)?|extract\\s+from|incoming|pull\\s+from|scrape)\\s+(?:a\\s+|the\\s+|our\\s+|\\d+\\s+)?(?:shopify(?:\\s+stores?)?|airtable|google\\s+sheets?|excel|csv|email|website\\s+form|form|api|crm)\\b",
+      "\\bjab\\s+bhi\\s+[^.,\\n]{1,50}\\s+aaye\\b",
+      "\\b\\d+\\s+shopify\\s+stores?\\b",
+      "\\b\\d[\\d,]*\\+?\\s*(?:excel|csv)\\s+(?:rows|sheets?)\\b",
+      "\\b(?:website\\s+form|spreadsheet\\s+report)\\b",
+      "(?<!into\\s)(?<!to\\s)\\bcrm\\b"
+    ],
+    "vague": [
+      "our data",
+      "incoming files"
+    ],
+    "question": "Where does the input data originate and in what exact structure/schema?"
+  },
+  {
+    "id": "output",
+    "label": "Output Destination & Format",
+    "priority": "Blocker",
+    "briefKey": "Output",
+    "patterns": [
+      "\\b(?:log\\s+(?:into|to)|export(?:\\s+clean\\s+csv\\s+files)?\\s+to|upload\\s+to|save\\s+(?:in|to)|pdf\\s+invoice\\s+to)\\s+(?:a\\s+|the\\s+|our\\s+)?(?:airtable|google\\s+sheets?|google\\s+drive|excel|csv(?:\\s+summary\\s+report)?|email|whatsapp|crm|slack|teams|notion|aws\\s+s3|s3|postgresql)(?:\\s*(?:\\+|and|,)\\s*(?:airtable|google\\s+sheets?|google\\s+drive|excel|csv|email|whatsapp|crm|slack|teams|notion|aws\\s+s3|s3|postgresql))*",
+      "(?:->|→|\\b(?:into|to))\\s+(?:a\\s+|the\\s+|our\\s+)?(?:airtable|google\\s+sheets?|google\\s+drive|excel|csv|email|whatsapp|crm|slack|teams|notion|aws\\s+s3|s3|postgresql)(?:\\s*(?:\\+|and|,)\\s*(?:airtable|google\\s+sheets?|google\\s+drive|excel|csv|email|whatsapp|crm|slack|teams|notion|aws\\s+s3|s3|postgresql))*",
+      "\\b(?:send|generate|email)\\s+(?:a\\s+)?(?:csv\\s+summary\\s+report|summary\\s+report)\\b[^.,\\n]*",
+      "\\b[a-z0-9\\s]{2,25}\\s+me\\s+jaye\\b"
+    ],
+    "vague": [
+      "a report",
+      "send summary"
+    ],
+    "question": "Where and in what exact format should the processed output be delivered?"
+  },
+  {
+    "id": "tools",
+    "label": "Allowed Tools & Stack",
+    "priority": "Important",
+    "briefKey": "Tools",
+    "patterns": [
+      "\\b(?:n8n|zapier|make(?:\\.com)?|google\\s+sheets?|python|apps\\s+script|excel|airtable)(?:\\s*[/,&]\\s*(?:n8n|zapier|make(?:\\.com)?|google\\s+sheets?|python|apps\\s+script|excel|airtable))*\\b"
+    ],
+    "vague": [
+      "any tool",
+      "best tool"
+    ],
+    "question": "Which automation platforms or languages are allowed or already paid for (e.g., n8n, Zapier, Python)?"
+  },
+  {
+    "id": "volume",
+    "label": "Data Volume & Frequency",
+    "priority": "Important",
+    "briefKey": "Volume",
+    "patterns": [
+      "(?:~|approx\\.?\\s*)?\\d[\\d,]*(?:\\.\\d+)?\\+?\\s*(?:excel\\s+|csv\\s+)?(?:rows|skus|records|emails|orders|invoices|items|leads|entries)(?:/(?:day|hr|hour|week|month))?\\b"
+    ],
+    "vague": [
+      "lots of",
+      "bulk",
+      "many records"
+    ],
+    "question": "Approximately how many records/runs per day or month must the workflow handle?"
+  },
+  {
+    "id": "credentials",
+    "label": "Credentials & Access Owner",
+    "priority": "Blocker",
+    "briefKey": "Credentials",
+    "patterns": [
+      "\\b(i|we)\\s+(?:will\\s+)?(?:provide|share)\\b[^.\\n]*\\b(access|login|api\\s+key|credentials)\\b"
+    ],
+    "vague": [
+      "you can access",
+      "will share later"
+    ],
+    "question": "Who owns the required API keys, service accounts, and logins, and how will access be shared?"
+  },
+  {
+    "id": "deadline",
+    "label": "Exact Deadline",
+    "priority": "Blocker",
+    "briefKey": "Deadline",
+    "patterns": [
+      "\\b\\d{1,2}(?:st|nd|rd|th)?\\s+(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*(?:,?\\s*\\d{4})?\\b",
+      "\\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\\s+\\d{1,2}(?:st|nd|rd|th)?(?:,?\\s*\\d{4})?\\b",
+      "\\b\\d{4}-\\d{2}-\\d{2}\\b",
+      "\\b(in|within)\\s+\\d+\\s+(days|weeks)\\b"
+    ],
+    "vague": [
+      "(?:target\\s+)?\\bQ[1-4]\\s*20\\d{2}\\b",
+      "(?:launch\\s+)?before\\s+[a-z0-9\\s]{2,25}",
+      "(?:diwali|holi|eid|christmas|new\\s+year|[a-z]+)\\s+se\\s+pehle",
+      "(?:by\\s+)?(?:this|next)\\s+(?:weekend|week|month|monday|tuesday|wednesday|thursday|friday|saturday|sunday)(?:\\s+tak)?",
+      "(?:is|iss|agle|agla)\\s+(?:hafta|hafte|week|mahine|month)(?:\\s+tak)?",
+      "(?:by\\s+)?end\\s+of\\s+(?:the\\s+)?(?:week|month|year)(?:\\s+(?:me|mein|tak))?",
+      "\\b(?:timeline\\s+)?\\d+\\s*(?:days?|din(?:\\s+me|\\s+mein)?|weeks?|hafta|hafte|months?|mahine)(?:\\s+(?:me|mein|tak))?\\b",
+      "jaldi(?:\\s+se)?",
+      "turant",
+      "fatafat",
+      "quickly",
+      "asap",
+      "soon",
+      "urgent",
+      "before\\s+diwali"
+    ],
+    "question": "By what exact date must the workflow be tested and live?"
+  },
+  {
+    "id": "approval",
+    "label": "Approval & Acceptance Test",
+    "priority": "Blocker",
+    "briefKey": "Approval",
+    "patterns": [
+      "\\b(?:approved\\s+by|sign[-\\s]?off\\s*(?:by)?)\\s+[^.,\\n]+",
+      "\\bdone\\s+(when|means)\\s+[^.\\n]+"
+    ],
+    "vague": [
+      "looks good",
+      "final check",
+      "works fine"
+    ],
+    "question": "What sample test run defines acceptance, and who signs off?"
+  },
+  {
+    "id": "budget",
+    "label": "Budget Range",
+    "priority": "Important",
+    "briefKey": "Budget",
+    "patterns": [
+      "(?:₹|rs\\.?\\s*|inr\\s*|\\$|€|£)\\s*\\d[\\d,]*(?:\\.\\d+)?\\s*(?:k|lakh|lac|cr|crore)?(?:\\s*(?:/|\\bper\\s+)\\s*(?:mo|month|yr|year|week|wk|hr|hour))?\\b",
+      "\\b\\d[\\d,]*(?:\\.\\d+)?\\s*(?:k|lakh|lac|cr|crore)?\\s*(?:inr|usd|rs\\.?|rupees|dollars)(?:\\s*(?:/|\\bper\\s+)\\s*(?:mo|month|yr|year|week|wk|hr|hour))?\\b",
+      "\\b(?:budget|rate|cost|price|paisa|kharcha)\\s*(?:is|hai|h|:|-)?\\s*\\d[\\d,]*(?:\\.\\d+)?\\s*(?:k|lakh|lac|cr|crore)?(?:\\s*(?:/|\\bper\\s+)\\s*(?:mo|month|yr|year|week|wk|hr|hour))?\\b",
+      "\\b\\d[\\d,]*(?:\\.\\d+)?\\s*(?:k|lakh|lac|cr|crore)?\\s*(?:ka\\s+)?(?:budget|tak)\\b"
+    ],
+    "vague": [
+      "rate\\s+batao",
+      "quote\\s+batao",
+      "cheap",
+      "affordable",
+      "low budget"
+    ],
+    "question": "What is your budget for setup and any ongoing tool subscriptions?"
+  },
+  {
+    "id": "maintenance",
+    "label": "Monitoring & Handover",
+    "priority": "Nice",
+    "briefKey": "Maintenance",
+    "patterns": [
+      "\\b(monthly\\s+maintenance|self[-\\s]?manage|documentation|handover)\\b"
+    ],
+    "vague": [
+      "support later",
+      "ongoing help"
+    ],
+    "question": "Who will monitor failed runs and maintain API tokens after handover?"
+  }
+]

@@ -1,0 +1,263 @@
+[
+  {
+    "id": "purpose",
+    "label": "Deliverable & Purpose",
+    "priority": "Blocker",
+    "briefKey": "Deliverable",
+    "patterns": [
+      "\\b(build|create|make|design|develop|redo|need|want)\\b[^.!?\\n]{0,80}?\\b(website|web\\s*site|web\\s*page|ecommerce\\s+site|e-commerce\\s+site|online\\s+store|marketing\\s+site|site|landing\\s+page|portfolio)\\b[^.!?\\n]{0,80}?(?=\\s*,\\s*(?:target|budget|timeline|launch|deadline)\\b|[.!?\\n]|$)",
+      "\\b(?:ecommerce|e-commerce|marketing|business|portfolio)?\\s*(?:website|web\\s*site|site|online\\s+store|landing\\s+page)\\s+(?:chahiye|banwani|banana)[^.,!?\\n]*",
+      "\\b(website|web\\s*site|site|online\\s+store|landing\\s+page)\\s+(?:for|ke\\s+liye)\\s+[^.,!?\\n]+",
+      "\\b[a-z]+\\s+landing\\s+page\\b"
+    ],
+    "vague": [
+      "something online",
+      "online presence",
+      "web presence"
+    ],
+    "question": "What is the primary business goal of the website and who is its target audience?"
+  },
+  {
+    "id": "page_list",
+    "label": "Page List & Total Count",
+    "priority": "Blocker",
+    "briefKey": "Pages",
+    "patterns": [
+      "\\b\\d+[-\\s]+pages?\\b",
+      "\\b(?:home|about|services|gallery|contact|pricing|features|menu|blog)(?:\\s*,\\s*|\\s+)(?:home|about|services|gallery|contact|pricing|features|menu|blog)(?:(?:\\s*,\\s*|\\s+)(?:home|about|services|gallery|contact|pricing|features|menu|blog))*\\b",
+      "\\b(home|about|menu|contact|services|pricing|landing|gallery|faq|blog|product|shop)\\s+page\\b",
+      "\\b[a-z]+\\s+page\\b"
+    ],
+    "vague": [
+      "a few pages",
+      "few pages",
+      "some pages",
+      "standard pages",
+      "few sections"
+    ],
+    "question": "Which exact pages do you need besides any already mentioned, and what is the total page count?"
+  },
+  {
+    "id": "features",
+    "label": "Interactive Features",
+    "priority": "Blocker",
+    "briefKey": "Features",
+    "patterns": [
+      "\\b((?:online\\s+)?admission\\s*form|whatsapp\\s+inquiry\\s*form|inquiry\\s*form|hubspot\\s*forms?|contact\\s*form|booking\\s*system|online\\s*(?:ordering|booking|payment)s?|cod\\s+(?:aur|and)\\s+upi(?:\\s+payment)?|upi\\s+payment|stripe(?:\\s+subscription\\s+billing)?|razorpay|user\\s+login|appointment|checkout|cart|login|search|gallery|blog|newsletter)\\b"
+    ],
+    "vague": [
+      "cool features",
+      "all features",
+      "interactive",
+      "smart features",
+      "functional"
+    ],
+    "question": "Which specific features (such as forms, booking, or payments) must be included?"
+  },
+  {
+    "id": "content_owner",
+    "label": "Content & Media Owner",
+    "priority": "Important",
+    "briefKey": "Content",
+    "patterns": [
+      "\\b(i\\s+will\\s+(?:send|provide|share|supply)|(?:our\\s+)?designer\\s+will\\s+(?:send|provide|share)|client\\s+(?:will\\s+)?(?:provide|send|supply|share)|we\\s+(?:have|will\\s+(?:send|provide|share)))\\b[^.!?\\n]{0,60}\\b(photos|text|copy|images|content|videos|logo)\\b",
+      "\\b(?:i|our\\s+designer)\\s+will\\s+(?:send|provide|share)\\s+[^.,\\n]+"
+    ],
+    "vague": [
+      "content later",
+      "photos soon",
+      "will share details"
+    ],
+    "question": "Who is providing the final text, photos, and branding assets, and when will they be ready?"
+  },
+  {
+    "id": "style_refs",
+    "label": "Style & Visual References",
+    "priority": "Important",
+    "briefKey": "Style",
+    "patterns": [
+      "(?:like|similar to)\\s+https?://\\S+",
+      "https?://\\S+",
+      "\\b(brand\\s*guidelines|style\\s*guide|figma|design\\s*system)\\b"
+    ],
+    "vague": [
+      "modern\\s+(?:aur|and)\\s+clean",
+      "modern",
+      "clean",
+      "sleek",
+      "minimal",
+      "stylish",
+      "attractive",
+      "professional",
+      "fresh",
+      "nice",
+      "simple"
+    ],
+    "question": "Which live websites or visual examples show the exact look and style you want?"
+  },
+  {
+    "id": "timeline",
+    "label": "Delivery Pace & Milestones",
+    "priority": "Important",
+    "briefKey": "Timeline",
+    "patterns": [
+      "\\b(in|within)\\s+\\d+\\s+(days|weeks|months)\\b",
+      "\\b(?:weekly\\s+)?milestones?\\b"
+    ],
+    "vague": [
+      "jaldi(?:\\s+se)?",
+      "turant",
+      "fatafat",
+      "quickly",
+      "fast",
+      "asap",
+      "urgent",
+      "urgently",
+      "soon",
+      "rush",
+      "(?:timeline\\s+)?\\d+\\s*(?:days?|din(?:\\s+me|\\s+mein)?|weeks?|hafta|hafte|months?|mahine)"
+    ],
+    "question": "What timeline and review milestones do you expect from kickoff to launch?"
+  },
+  {
+    "id": "deadline",
+    "label": "Exact Launch Date",
+    "priority": "Blocker",
+    "briefKey": "Deadline",
+    "patterns": [
+      "\\b\\d{1,2}(?:st|nd|rd|th)?\\s+(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*(?:,?\\s*\\d{4})?\\b",
+      "\\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\\s+\\d{1,2}(?:st|nd|rd|th)?(?:,?\\s*\\d{4})?\\b",
+      "\\b\\d{4}-\\d{2}-\\d{2}\\b",
+      "\\b\\d{1,2}/\\d{1,2}/\\d{2,4}\\b",
+      "\\b(in|within)\\s+\\d+\\s+(days|weeks)\\b"
+    ],
+    "vague": [
+      "(?:target\\s+)?\\bQ[1-4]\\s*20\\d{2}\\b",
+      "(?:launch\\s+)?before\\s+(?:diwali|holi|eid|christmas|new\\s+year|[a-z0-9\\s]{2,25})",
+      "(?:diwali|holi|eid|christmas|new\\s+year|[a-z]+)\\s+se\\s+pehle",
+      "(?:by\\s+)?(?:this|next)\\s+(?:weekend|week|month|monday|tuesday|wednesday|thursday|friday|saturday|sunday)(?:\\s+tak)?",
+      "(?:is|iss|agle|agla)\\s+(?:hafta|hafte|week|mahine|month)(?:\\s+tak)?",
+      "(?:by\\s+)?end\\s+of\\s+(?:the\\s+)?(?:week|month|year)(?:\\s+(?:me|mein|tak))?",
+      "\\b(?:timeline\\s+)?\\d+\\s*(?:days?|din(?:\\s+me|\\s+mein)?|weeks?|hafta|hafte|months?|mahine)(?:\\s+(?:me|mein|tak))?\\b",
+      "diwali",
+      "holi",
+      "eid",
+      "christmas",
+      "new\\s+year",
+      "jaldi(?:\\s+se)?",
+      "turant",
+      "fatafat",
+      "quickly",
+      "asap",
+      "soon",
+      "urgent"
+    ],
+    "question": "What exact calendar date should the site be live?"
+  },
+  {
+    "id": "domain_hosting",
+    "label": "Domain & Hosting",
+    "priority": "Important",
+    "briefKey": "Domain & Hosting",
+    "patterns": [
+      "\\b(have|own|bought|purchased)\\s+(a\\s+)?domain\\b",
+      "\\bhosting\\s+(on|with)\\s+\\w+\\b",
+      "\\b(?:godaddy|namecheap|vercel|netlify|hostinger|cloudflare|cpanel|webflow)\\b(?:\\s+(?:domain|hosting))?",
+      "\\b(domain|hosting|aws)\\b[^.!?\\n]{0,30}\\b(purchased|owned|have|bought|ready|use)\\b"
+    ],
+    "vague": [
+      "need\\s+(?:a\\s+)?(?:domain|hosting)",
+      "help\\s+with\\s+(?:domain|hosting)",
+      "online\\s+(?:hosting|domain|server)",
+      "host\\s+it\\s+online",
+      "(?:domain|hosting|server)\\s+[^.,\\n]{0,20}(?:needed|chahiye|nahi\\s+hai|help)"
+    ],
+    "question": "Do you already own a domain and hosting, or should we set them up and bill them separately?"
+  },
+  {
+    "id": "form_routing",
+    "label": "Form & Lead Routing",
+    "priority": "Nice",
+    "briefKey": "Form Routing",
+    "patterns": [
+      "\\b[a-z0-9._%+-]+@[a-z0-9.-]+\\.[a-z]{2,}\\b",
+      "\\b(send|forward)\\s+(submissions|inquiries|enquiries|messages|leads)\\s+to\\b[^.\\n]*",
+      "\\b(whatsapp\\s+(?:inquiry|notification|lead)|hubspot|crm)\\b"
+    ],
+    "vague": [
+      "get messages",
+      "receive leads",
+      "get enquiries"
+    ],
+    "question": "Where should contact-form or inquiry messages be delivered (email address, WhatsApp, or CRM)?"
+  },
+  {
+    "id": "approval",
+    "label": "Definition of Done & Approval",
+    "priority": "Blocker",
+    "briefKey": "Approval",
+    "patterns": [
+      "\\b(?:final\\s+)?(?:sign[-\\s]?off|approval|approved)\\s+by\\s+[^.,\\n]+",
+      "\\b(sign[-\\s]?off|revision\\s+rounds?|definition\\s+of\\s+done)\\b[^.,\\n]*",
+      "\\bdone\\s+(when|means)\\s+[^.\\n]+"
+    ],
+    "vague": [
+      "until i like it",
+      "unlimited changes",
+      "looks good",
+      "final check"
+    ],
+    "question": "How will we confirm the site is finished, and who gives final sign-off?"
+  },
+  {
+    "id": "budget",
+    "label": "Budget Range",
+    "priority": "Important",
+    "briefKey": "Budget",
+    "patterns": [
+      "(?:₹|rs\\.?\\s*|inr\\s*|\\$|€|£)\\s*\\d[\\d,]*(?:\\.\\d+)?\\s*(?:k|lakh|lac|cr|crore)?(?:\\s*(?:/|\\bper\\s+)\\s*(?:mo|month|yr|year|week|wk|hr|hour))?\\b",
+      "\\b\\d[\\d,]*(?:\\.\\d+)?\\s*(?:k|lakh|lac|cr|crore)?\\s*(?:inr|usd|rs\\.?|rupees|dollars)(?:\\s*(?:/|\\bper\\s+)\\s*(?:mo|month|yr|year|week|wk|hr|hour))?\\b",
+      "\\b(?:budget|rate|cost|price|paisa|kharcha)\\s*(?:is|hai|h|:|-)?\\s*\\d[\\d,]*(?:\\.\\d+)?\\s*(?:k|lakh|lac|cr|crore)?(?:\\s*(?:/|\\bper\\s+)\\s*(?:mo|month|yr|year|week|wk|hr|hour))?\\b",
+      "\\b\\d[\\d,]*(?:\\.\\d+)?\\s*(?:k|lakh|lac|cr|crore)?\\s*(?:ka\\s+)?(?:budget|tak)\\b"
+    ],
+    "vague": [
+      "rate\\s+batao",
+      "quote\\s+batao",
+      "affordable",
+      "cheap",
+      "low budget",
+      "reasonable price",
+      "best price"
+    ],
+    "question": "What is your target budget range for this project?"
+  },
+  {
+    "id": "maintenance",
+    "label": "Post-Launch Maintenance",
+    "priority": "Nice",
+    "briefKey": "Maintenance",
+    "patterns": [
+      "\\b(monthly\\s+maintenance|retainer|ongoing\\s+support|self[-\\s]?manage)\\b",
+      "\\bmaintenance\\s+for\\s+\\d+\\s+\\w+\\b"
+    ],
+    "vague": [
+      "future updates",
+      "support later"
+    ],
+    "question": "Who will handle updates, backups, and maintenance after launch?"
+  },
+  {
+    "id": "analytics",
+    "label": "Analytics & Tracking",
+    "priority": "Nice",
+    "briefKey": "Analytics",
+    "patterns": [
+      "\\b(google\\s+analytics(?:\\s+ga4)?|ga4|plausible|posthog|mixpanel)\\b"
+    ],
+    "vague": [
+      "track visitors",
+      "analytics"
+    ],
+    "question": "Do you need visitor analytics or conversion tracking set up?"
+  }
+]

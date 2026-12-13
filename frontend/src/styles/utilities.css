@@ -1,0 +1,8 @@
+.actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.clip { overflow: hidden; display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow-wrap: anywhere; }
+.printout { display: none; }
+@media print {
+  .nav, .analyzer header, .panels, .analyzer footer { display: none; }
+  .printout { display: block; white-space: pre-wrap; font: inherit; }
+  body { background: #fff; }
+}

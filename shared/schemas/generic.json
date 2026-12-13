@@ -1,0 +1,220 @@
+[
+  {
+    "id": "deliverable",
+    "label": "Deliverable",
+    "priority": "Blocker",
+    "briefKey": "Deliverable",
+    "patterns": [
+      "\\b\\d+-slide\\s+[^.,\\n]+",
+      "\\b(?:security\\s*(?:&|and)\\s*seo\\s+audit(?:\\s*\\+\\s*pdf\\s+summary)?)\\b",
+      "\\bcorporate\\s+event\\b[^.,\\n]*",
+      "\\b(need|want|build|create|make)\\s+(?:a|an)\\s+[^.,!?\\n]+?(?=\\s*,\\s*(?:target|budget|timeline|launch|deadline)\\b|[.,!?\\n]|$)"
+    ],
+    "vague": [
+      "something",
+      "some work",
+      "some help"
+    ],
+    "question": "What exact deliverable or output should be produced?"
+  },
+  {
+    "id": "purpose",
+    "label": "Goal & Purpose",
+    "priority": "Blocker",
+    "briefKey": "Purpose",
+    "patterns": [
+      "\\b(so\\s+that|in\\s+order\\s+to)\\s+[^.,\\n]+"
+    ],
+    "vague": [
+      "grow business",
+      "help my shop"
+    ],
+    "question": "What is the primary goal this project should achieve?"
+  },
+  {
+    "id": "audience",
+    "label": "Target Audience",
+    "priority": "Important",
+    "briefKey": "Audience",
+    "patterns": [
+      "\\bfor\\s+(?:our|my)\\s+(customers|clients|team|students|members|patients)\\b",
+      "\\bfor\\s+b2b\\s+saas\\b",
+      "\\b\\d+\\s+logo\\s+ke\\s+liye\\b"
+    ],
+    "vague": [
+      "everyone",
+      "general public"
+    ],
+    "question": "Who is the intended audience or end user?"
+  },
+  {
+    "id": "scope",
+    "label": "Scope & Requirements",
+    "priority": "Blocker",
+    "briefKey": "Scope",
+    "patterns": [
+      "\\bmust\\s+(?:include|have|support)\\s+[^.,\\n]+",
+      "\\bfull\\s+management\\b",
+      "\\b\\d+\\s+revisions?\\b"
+    ],
+    "vague": [
+      "everything",
+      "standard things"
+    ],
+    "question": "What specific items are in scope versus explicitly out of scope?"
+  },
+  {
+    "id": "content",
+    "label": "Content & Inputs Owner",
+    "priority": "Important",
+    "briefKey": "Content Owner",
+    "patterns": [
+      "\\boutline\\s+(?:provided|ready|attached)\\b",
+      "\\bi\\s+will\\s+(?:send|provide|share)\\s+[^.,\\n]+"
+    ],
+    "vague": [
+      "content later",
+      "details soon"
+    ],
+    "question": "Who provides the source material, assets, or information, and by when?"
+  },
+  {
+    "id": "references",
+    "label": "Examples & References",
+    "priority": "Nice",
+    "briefKey": "References",
+    "patterns": [
+      "(?:like|similar to)\\s+https?://\\S+",
+      "https?://\\S+"
+    ],
+    "vague": [
+      "modern\\s+clean",
+      "modern",
+      "nice",
+      "professional",
+      "good quality"
+    ],
+    "question": "Can you share 1–2 concrete examples of work you like?"
+  },
+  {
+    "id": "timeline",
+    "label": "Delivery Pace & Milestones",
+    "priority": "Important",
+    "briefKey": "Timeline",
+    "patterns": [
+      "\\bweekly\\s+milestones?\\b",
+      "\\b(in|within)\\s+\\d+\\s+(days|weeks|months)\\b",
+      "\\bmilestones?\\b"
+    ],
+    "vague": [
+      "jaldi(?:\\s+se)?",
+      "turant",
+      "fatafat",
+      "quickly",
+      "fast",
+      "asap",
+      "soon",
+      "urgent",
+      "(?:timeline\\s+)?\\d+\\s*(?:days?|din(?:\\s+me|\\s+mein)?|weeks?|hafta|hafte|months?|mahine)"
+    ],
+    "question": "What review checkpoints or intermediate milestones are expected?"
+  },
+  {
+    "id": "deadline",
+    "label": "Exact Deadline",
+    "priority": "Blocker",
+    "briefKey": "Deadline",
+    "patterns": [
+      "\\b\\d{1,2}(?:st|nd|rd|th)?\\s+(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*(?:,?\\s*\\d{4})?\\b",
+      "\\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\\s+\\d{1,2}(?:st|nd|rd|th)?(?:,?\\s*\\d{4})?\\b",
+      "\\b\\d{4}-\\d{2}-\\d{2}\\b",
+      "\\b(in|within)\\s+\\d+\\s+(days|weeks)\\b"
+    ],
+    "vague": [
+      "(?:target\\s+)?\\bQ[1-4]\\s*20\\d{2}\\b",
+      "(?:launch\\s+)?before\\s+[a-z0-9\\s]{2,25}",
+      "(?:diwali|holi|eid|christmas|new\\s+year|[a-z]+)\\s+se\\s+pehle",
+      "(?:by\\s+)?(?:this|next)\\s+(?:weekend|week|month|monday|tuesday|wednesday|thursday|friday|saturday|sunday)(?:\\s+tak)?",
+      "(?:is|iss|agle|agla)\\s+(?:hafta|hafte|week|mahine|month)(?:\\s+tak)?",
+      "(?:by\\s+)?end\\s+of\\s+(?:the\\s+)?(?:week|month|year)(?:\\s+(?:me|mein|tak))?",
+      "\\b(?:timeline\\s+)?\\d+\\s*(?:days?|din(?:\\s+me|\\s+mein)?|weeks?|hafta|hafte|months?|mahine)(?:\\s+(?:me|mein|tak))?\\b",
+      "jaldi(?:\\s+se)?",
+      "turant",
+      "fatafat",
+      "quickly",
+      "asap",
+      "soon",
+      "urgent",
+      "before\\s+diwali",
+      "tomorrow"
+    ],
+    "question": "What is the exact calendar deadline?"
+  },
+  {
+    "id": "constraints",
+    "label": "Technical or Format Constraints",
+    "priority": "Important",
+    "briefKey": "Constraints",
+    "patterns": [
+      "\\bowasp\\s+top\\s+10\\b",
+      "\\bin\\s+(?:ppt|powerpoint|figma|pdf)(?:\\s*(?:&|and|,)\\s*(?:ppt|powerpoint|figma|pdf))*\\b",
+      "\\bpdf\\s+summary\\b",
+      "\\b(must\\s+use|compatible\\s+with|format\\s*:)\\s+[^.,\\n]+"
+    ],
+    "vague": [
+      "easy to use",
+      "flexible"
+    ],
+    "question": "Are there any mandatory tools, formats, or compatibility constraints?"
+  },
+  {
+    "id": "approval",
+    "label": "Approval & Definition of Done",
+    "priority": "Blocker",
+    "briefKey": "Approval",
+    "patterns": [
+      "\\b(?:approved\\s+by|sign[-\\s]?off\\s*(?:by)?)\\s+[^.,\\n]+",
+      "\\bdone\\s+(when|means)\\s+[^.\\n]+",
+      "\\b(?:ceo|cto|vp\\s+eng|founder)\\b"
+    ],
+    "vague": [
+      "looks good",
+      "final check"
+    ],
+    "question": "Who approves the final deliverable, and what counts as done?"
+  },
+  {
+    "id": "budget",
+    "label": "Budget Range",
+    "priority": "Important",
+    "briefKey": "Budget",
+    "patterns": [
+      "(?:₹|rs\\.?\\s*|inr\\s*|\\$|€|£)\\s*\\d[\\d,]*(?:\\.\\d+)?\\s*(?:k|lakh|lac|cr|crore)?(?:\\s*(?:/|\\bper\\s+)\\s*(?:mo|month|yr|year|week|wk|hr|hour))?\\b",
+      "\\b\\d[\\d,]*(?:\\.\\d+)?\\s*(?:k|lakh|lac|cr|crore)?\\s*(?:inr|usd|rs\\.?|rupees|dollars)(?:\\s*(?:/|\\bper\\s+)\\s*(?:mo|month|yr|year|week|wk|hr|hour))?\\b",
+      "\\b(?:budget|rate|cost|price|paisa|kharcha)\\s*(?:is|hai|h|:|-)?\\s*\\d[\\d,]*(?:\\.\\d+)?\\s*(?:k|lakh|lac|cr|crore)?(?:\\s*(?:/|\\bper\\s+)\\s*(?:mo|month|yr|year|week|wk|hr|hour))?\\b",
+      "\\b\\d[\\d,]*(?:\\.\\d+)?\\s*(?:k|lakh|lac|cr|crore)?\\s*(?:ka\\s+)?(?:budget|tak)\\b"
+    ],
+    "vague": [
+      "rate\\s+batao",
+      "quote\\s+batao",
+      "cheap",
+      "affordable",
+      "low budget"
+    ],
+    "question": "What is your budget range for this work?"
+  },
+  {
+    "id": "maintenance",
+    "label": "Post-Delivery Support",
+    "priority": "Nice",
+    "briefKey": "Support",
+    "patterns": [
+      "\\b(support\\s+for\\s+\\d+\\s+\\w+|handover)\\b"
+    ],
+    "vague": [
+      "support later",
+      "help after"
+    ],
+    "question": "Will any ongoing support or updates be needed after handover?"
+  }
+]

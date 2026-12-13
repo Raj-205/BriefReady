@@ -1,0 +1,222 @@
+[
+  {
+    "id": "deliverables",
+    "label": "Deliverables Scope",
+    "priority": "Blocker",
+    "briefKey": "Deliverables",
+    "patterns": [
+      "\\bprimary\\s+logo\\b",
+      "\\blogo(?:\\s+and|\\s*,|\\s*&)?\\s*(?:brand\\s+)?(?:colou?rs|fonts|guidelines)\\b",
+      "\\bbrand\\s+guidelines\\b",
+      "\\blogo\\s+only\\b",
+      "\\b(?:minimalist\\s+)?logo\\b"
+    ],
+    "vague": [
+      "branding",
+      "full package",
+      "complete identity"
+    ],
+    "question": "Do you need only a primary logo, or also secondary marks, colour palette, typography, and brand guidelines?"
+  },
+  {
+    "id": "purpose",
+    "label": "Brand & Business Context",
+    "priority": "Blocker",
+    "briefKey": "Brand Purpose",
+    "patterns": [
+      "\\b(?:cafe|brand|company|channel|startup)\\s+['\"][^'\"]+['\"]",
+      "\\b(logo|branding|rebrand(?:ing)?)\\s+for\\s+[^.,!?\\n]+?(?=\\s+\\b(?:by\\s+this|by\\s+next|before|asap|quickly|jaldi|turant|fatafat)\\b|\\s*,\\s*(?:target|budget|timeline|launch|deadline)\\b|[.,!?\\n]|$)",
+      "\\b[A-Za-z0-9&]+\\s+(?:b2b\\s+)?rebrand(?:ing)?\\b"
+    ],
+    "vague": [
+      "for my business",
+      "new brand"
+    ],
+    "question": "What does your brand do, what is its name/tagline, and who is the target audience?"
+  },
+  {
+    "id": "usage",
+    "label": "Usage Contexts",
+    "priority": "Blocker",
+    "briefKey": "Usage Contexts",
+    "patterns": [
+      "\\b(?:used\\s+on|for|on)\\s+(?:packaging|signboard|website|social\\s+media|merchandise|print|linkedin|instagram|ig|youtube|pitch\\s+decks?)[^.,\\n]*",
+      "\\b(?:ig\\s*/\\s*packaging|packaging|youtube\\s+channel)\\b"
+    ],
+    "vague": [
+      "everywhere",
+      "all places"
+    ],
+    "question": "Where will the logo be used (website, packaging, signage, social media, or print)?"
+  },
+  {
+    "id": "colour_typography",
+    "label": "Colour & Typography Preferences",
+    "priority": "Important",
+    "briefKey": "Colours & Fonts",
+    "patterns": [
+      "\\b(?:navy|blue|gold|black|white|red|green|yellow|purple|orange|teal|silver)(?:\\s*(?:and|&|/|,)\\s*(?:navy|blue|gold|black|white|red|green|yellow|purple|orange|teal|silver))+\\b",
+      "\\b(hex|pantone|cmyk|rgb|#[0-9a-f]{3,6})\\b",
+      "\\b(serif|sans[-\\s]?serif|script\\s+font)\\b"
+    ],
+    "vague": [
+      "brand colou?rs",
+      "bright colours",
+      "nice font"
+    ],
+    "question": "Do you have specific brand colours, hex codes, or typography styles in mind (or off-limits)?"
+  },
+  {
+    "id": "formats",
+    "label": "File Formats",
+    "priority": "Important",
+    "briefKey": "File Formats",
+    "patterns": [
+      "\\b(?:svg|png|pdf|eps|ai)(?:\\s*[,/&]\\s*(?:svg|png|pdf|eps|ai))*\\b"
+    ],
+    "vague": [
+      "all formats",
+      "high resolution"
+    ],
+    "question": "Which export file formats do you require (e.g., SVG, AI/EPS, transparent PNG, PDF)?"
+  },
+  {
+    "id": "revisions",
+    "label": "Concepts & Revision Rounds",
+    "priority": "Blocker",
+    "briefKey": "Revisions",
+    "patterns": [
+      "\\b\\d+\\s+(?:concepts?|revisions?|rounds?)\\b"
+    ],
+    "vague": [
+      "some changes",
+      "until happy",
+      "unlimited revisions"
+    ],
+    "question": "How many initial concepts and revision rounds should be included?"
+  },
+  {
+    "id": "references",
+    "label": "Visual References",
+    "priority": "Important",
+    "briefKey": "References",
+    "patterns": [
+      "(?:like|similar to)\\s+https?://\\S+",
+      "https?://\\S+",
+      "\\bmood\\s*board\\b"
+    ],
+    "vague": [
+      "modern",
+      "unique",
+      "premium",
+      "minimalist",
+      "minimal",
+      "clean",
+      "bold"
+    ],
+    "question": "Can you share 2–3 existing logos or a mood board that match the direction you want?"
+  },
+  {
+    "id": "ownership",
+    "label": "Ownership & Licence",
+    "priority": "Blocker",
+    "briefKey": "Ownership",
+    "patterns": [
+      "\\b(full\\s+ownership|exclusive\\s+(?:rights|licence|license)|copyright\\s+transfer)\\b"
+    ],
+    "vague": [
+      "our logo",
+      "full rights"
+    ],
+    "question": "Will full commercial copyright and editable source files transfer upon final payment?"
+  },
+  {
+    "id": "timeline",
+    "label": "Delivery Pace & Milestones",
+    "priority": "Important",
+    "briefKey": "Timeline",
+    "patterns": [
+      "\\b(in|within)\\s+\\d+\\s+(days|weeks)\\b",
+      "\\bmilestones?\\b"
+    ],
+    "vague": [
+      "jaldi(?:\\s+se)?",
+      "turant",
+      "fatafat",
+      "quickly",
+      "fast",
+      "asap",
+      "urgent",
+      "soon",
+      "(?:timeline\\s+)?\\d+\\s*(?:days?|din(?:\\s+me|\\s+mein)?|weeks?|hafta|hafte|months?|mahine)"
+    ],
+    "question": "When do you expect first concepts versus final packaged deliverables?"
+  },
+  {
+    "id": "deadline",
+    "label": "Exact Deadline",
+    "priority": "Blocker",
+    "briefKey": "Deadline",
+    "patterns": [
+      "\\b\\d{1,2}(?:st|nd|rd|th)?\\s+(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*(?:,?\\s*\\d{4})?\\b",
+      "\\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\\s+\\d{1,2}(?:st|nd|rd|th)?(?:,?\\s*\\d{4})?\\b",
+      "\\b\\d{4}-\\d{2}-\\d{2}\\b",
+      "\\b(in|within)\\s+\\d+\\s+(days|weeks)\\b"
+    ],
+    "vague": [
+      "(?:target\\s+)?\\bQ[1-4]\\s*20\\d{2}\\b",
+      "(?:launch\\s+)?before\\s+[a-z0-9\\s]{2,25}",
+      "(?:diwali|holi|eid|christmas|new\\s+year|[a-z]+)\\s+se\\s+pehle",
+      "(?:by\\s+)?(?:this|next)\\s+(?:weekend|week|month|monday|tuesday|wednesday|thursday|friday|saturday|sunday)(?:\\s+tak)?",
+      "(?:is|iss|agle|agla)\\s+(?:hafta|hafte|week|mahine|month)(?:\\s+tak)?",
+      "(?:by\\s+)?end\\s+of\\s+(?:the\\s+)?(?:week|month|year)(?:\\s+(?:me|mein|tak))?",
+      "\\b(?:timeline\\s+)?\\d+\\s*(?:days?|din(?:\\s+me|\\s+mein)?|weeks?|hafta|hafte|months?|mahine)(?:\\s+(?:me|mein|tak))?\\b",
+      "jaldi(?:\\s+se)?",
+      "turant",
+      "fatafat",
+      "quickly",
+      "asap",
+      "soon",
+      "urgent",
+      "before\\s+diwali"
+    ],
+    "question": "What exact date do you need the final brand files?"
+  },
+  {
+    "id": "approval",
+    "label": "Approval & Sign-off",
+    "priority": "Blocker",
+    "briefKey": "Approval",
+    "patterns": [
+      "\\b(?:approved\\s+by|sign[-\\s]?off\\s*(?:by)?)\\s+[^.,\\n]+",
+      "\\bdone\\s+(when|means)\\s+[^.\\n]+",
+      "\\b(?:ceo|cto|founder)\\b"
+    ],
+    "vague": [
+      "looks good",
+      "final check",
+      "team will see"
+    ],
+    "question": "Who has final decision-making authority to approve the logo?"
+  },
+  {
+    "id": "budget",
+    "label": "Budget Range",
+    "priority": "Important",
+    "briefKey": "Budget",
+    "patterns": [
+      "(?:₹|rs\\.?\\s*|inr\\s*|\\$|€|£)\\s*\\d[\\d,]*(?:\\.\\d+)?\\s*(?:k|lakh|lac|cr|crore)?(?:\\s*(?:/|\\bper\\s+)\\s*(?:mo|month|yr|year|week|wk|hr|hour))?\\b",
+      "\\b\\d[\\d,]*(?:\\.\\d+)?\\s*(?:k|lakh|lac|cr|crore)?\\s*(?:inr|usd|rs\\.?|rupees|dollars)(?:\\s*(?:/|\\bper\\s+)\\s*(?:mo|month|yr|year|week|wk|hr|hour))?\\b",
+      "\\b(?:budget|rate|cost|price|paisa|kharcha)\\s*(?:is|hai|h|:|-)?\\s*\\d[\\d,]*(?:\\.\\d+)?\\s*(?:k|lakh|lac|cr|crore)?(?:\\s*(?:/|\\bper\\s+)\\s*(?:mo|month|yr|year|week|wk|hr|hour))?\\b",
+      "\\b\\d[\\d,]*(?:\\.\\d+)?\\s*(?:k|lakh|lac|cr|crore)?\\s*(?:ka\\s+)?(?:budget|tak)\\b"
+    ],
+    "vague": [
+      "rate\\s+batao",
+      "quote\\s+batao",
+      "cheap",
+      "affordable",
+      "low budget"
+    ],
+    "question": "What is your budget range for this branding project?"
+  }
+]

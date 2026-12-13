@@ -1,0 +1,222 @@
+[
+  {
+    "id": "kind",
+    "label": "Video Format & Type",
+    "priority": "Blocker",
+    "briefKey": "Video Type",
+    "patterns": [
+      "\\b(promo|tutorial|explainer|highlight|reel|ad|product|youtube)\\s+video\\b",
+      "\\b(?:explainer|(?:\\d+\\s+)?(?:[a-z]+\\s+){0,4}reels?|edit\\s+a\\s+video)\\b"
+    ],
+    "vague": [
+      "a video",
+      "some video"
+    ],
+    "question": "What exact type of video is this (promo, tutorial, explainer, ad, or reel)?"
+  },
+  {
+    "id": "duration",
+    "label": "Target Duration",
+    "priority": "Blocker",
+    "briefKey": "Duration",
+    "patterns": [
+      "\\b\\d+[ -]?(?:sec(?:ond)?s?|min(?:ute)?s?)\\b"
+    ],
+    "vague": [
+      "short",
+      "not too long",
+      "quick video"
+    ],
+    "question": "How long should the final edited video be (in seconds or minutes)?"
+  },
+  {
+    "id": "platform",
+    "label": "Aspect Ratio & Platform",
+    "priority": "Blocker",
+    "briefKey": "Platform & Ratio",
+    "patterns": [
+      "\\b(9:16|16:9|1:1|4:5)\\b",
+      "\\b(instagram|ig|youtube|yt|facebook|tiktok|linkedin)\\b"
+    ],
+    "vague": [
+      "social media",
+      "online"
+    ],
+    "question": "Which platform(s) and aspect ratio (9:16 vertical, 16:9 widescreen, 1:1 square) do you need?"
+  },
+  {
+    "id": "script",
+    "label": "Script & Storyboard",
+    "priority": "Blocker",
+    "briefKey": "Script",
+    "patterns": [
+      "\\bscript\\s+(?:provided|ready|included|attached)\\b",
+      "\\b(i|we)\\s+(?:will\\s+)?(?:write|send|have|provide)\\s+(?:the\\s+)?script\\b"
+    ],
+    "vague": [
+      "storyline",
+      "script idea"
+    ],
+    "question": "Who is writing and approving the script before editing starts?"
+  },
+  {
+    "id": "footage",
+    "label": "Footage & Assets Source",
+    "priority": "Blocker",
+    "briefKey": "Footage",
+    "patterns": [
+      "\\b(?:google\\s+drive|drive)?\\s*raw\\s+footage\\b",
+      "\\b(i|we)\\s+(?:will\\s+)?(?:send|share|have|provide)\\b[^.\\n]*\\bfootage\\b",
+      "\\bfrom\\s+our\\s+footage\\b",
+      "\\bstock\\s+footage\\b"
+    ],
+    "vague": [
+      "some clips",
+      "raw files later"
+    ],
+    "question": "Who supplies the raw footage, product clips, or licensed stock media?"
+  },
+  {
+    "id": "voice",
+    "label": "Voiceover",
+    "priority": "Important",
+    "briefKey": "Voiceover",
+    "patterns": [
+      "\\b(us|uk|indian|hindi|english)\\s+voice\\s*over\\b",
+      "\\bno\\s+voice\\s*over\\b"
+    ],
+    "vague": [
+      "narration",
+      "voiceover"
+    ],
+    "question": "Do you need a voiceover, and if so, in which language and accent/tone?"
+  },
+  {
+    "id": "subtitles",
+    "label": "Subtitles & Captions",
+    "priority": "Nice",
+    "briefKey": "Subtitles",
+    "patterns": [
+      "\\b(hindi|english)\\s+(?:subtitles|captions)\\b",
+      "\\bno\\s+subtitles\\b",
+      "\\b(?:add|with|include)\\s+(?:subtitles|captions)\\b",
+      "\\bcaptions\\b"
+    ],
+    "vague": [
+      "captions maybe",
+      "text on screen"
+    ],
+    "question": "Should burned-in subtitles or SRT captions be included, and in which language?"
+  },
+  {
+    "id": "music_sfx",
+    "label": "Music & Sound Design",
+    "priority": "Nice",
+    "briefKey": "Audio & Music",
+    "patterns": [
+      "\\b(?:royalty[-\\s]?free\\s+music|licensed\\s+music|no\\s+music|background\\s+track|music\\s*(?:\\+|and)\\s*sfx|sfx|gaana\\s+romantic|romantic\\s+gaana)\\b"
+    ],
+    "vague": [
+      "good music",
+      "upbeat audio",
+      "music"
+    ],
+    "question": "Do you have licensed background music, or should we source royalty-free tracks and SFX?"
+  },
+  {
+    "id": "style_refs",
+    "label": "Style & Editing References",
+    "priority": "Important",
+    "briefKey": "Style References",
+    "patterns": [
+      "(?:like|similar to)\\s+https?://\\S+",
+      "https?://\\S+"
+    ],
+    "vague": [
+      "fast paced",
+      "cinematic",
+      "modern",
+      "clean"
+    ],
+    "question": "Can you share 1–2 reference videos showing the pacing, transitions, and text style you prefer?"
+  },
+  {
+    "id": "revisions",
+    "label": "Revision Rounds",
+    "priority": "Important",
+    "briefKey": "Revisions",
+    "patterns": [
+      "\\b\\d+\\s+(revisions|rounds)\\b"
+    ],
+    "vague": [
+      "some changes",
+      "tweaks later"
+    ],
+    "question": "How many rounds of cut/colour/caption revisions are included?"
+  },
+  {
+    "id": "deadline",
+    "label": "Exact Delivery Date",
+    "priority": "Blocker",
+    "briefKey": "Deadline",
+    "patterns": [
+      "\\b\\d{1,2}(?:st|nd|rd|th)?\\s+(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*(?:,?\\s*\\d{4})?\\b",
+      "\\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\\s+\\d{1,2}(?:st|nd|rd|th)?(?:,?\\s*\\d{4})?\\b",
+      "\\b\\d{4}-\\d{2}-\\d{2}\\b",
+      "\\b(in|within)\\s+\\d+\\s+(days|weeks)\\b"
+    ],
+    "vague": [
+      "(?:target\\s+)?\\bQ[1-4]\\s*20\\d{2}\\b",
+      "(?:launch\\s+)?before\\s+[a-z0-9\\s]{2,25}",
+      "(?:diwali|holi|eid|christmas|new\\s+year|[a-z]+)\\s+se\\s+pehle",
+      "(?:by\\s+)?(?:this|next)\\s+(?:weekend|week|month|monday|tuesday|wednesday|thursday|friday|saturday|sunday)(?:\\s+tak)?",
+      "(?:is|iss|agle|agla)\\s+(?:hafta|hafte|week|mahine|month)(?:\\s+tak)?",
+      "(?:by\\s+)?end\\s+of\\s+(?:the\\s+)?(?:week|month|year)(?:\\s+(?:me|mein|tak))?",
+      "\\b(?:timeline\\s+)?\\d+\\s*(?:days?|din(?:\\s+me|\\s+mein)?|weeks?|hafta|hafte|months?|mahine)(?:\\s+(?:me|mein|tak))?\\b",
+      "jaldi(?:\\s+se)?",
+      "turant",
+      "fatafat",
+      "quickly",
+      "asap",
+      "soon",
+      "urgent",
+      "before\\s+diwali"
+    ],
+    "question": "What exact calendar date do you need the final exported video?"
+  },
+  {
+    "id": "approval",
+    "label": "Approval & Sign-off",
+    "priority": "Blocker",
+    "briefKey": "Approval",
+    "patterns": [
+      "\\b(?:approved\\s+by|sign[-\\s]?off\\s*(?:by)?)\\s+[^.,\\n]+",
+      "\\bdone\\s+(when|means)\\s+[^.\\n]+"
+    ],
+    "vague": [
+      "looks good",
+      "final check"
+    ],
+    "question": "Who approves the rough cut and final master?"
+  },
+  {
+    "id": "budget",
+    "label": "Budget Range",
+    "priority": "Important",
+    "briefKey": "Budget",
+    "patterns": [
+      "(?:₹|rs\\.?\\s*|inr\\s*|\\$|€|£)\\s*\\d[\\d,]*(?:\\.\\d+)?\\s*(?:k|lakh|lac|cr|crore)?(?:\\s*(?:/|\\bper\\s+)\\s*(?:mo|month|yr|year|week|wk|hr|hour))?\\b",
+      "\\b\\d[\\d,]*(?:\\.\\d+)?\\s*(?:k|lakh|lac|cr|crore)?\\s*(?:inr|usd|rs\\.?|rupees|dollars)(?:\\s*(?:/|\\bper\\s+)\\s*(?:mo|month|yr|year|week|wk|hr|hour))?\\b",
+      "\\b(?:budget|rate|cost|price|paisa|kharcha)\\s*(?:is|hai|h|:|-)?\\s*\\d[\\d,]*(?:\\.\\d+)?\\s*(?:k|lakh|lac|cr|crore)?(?:\\s*(?:/|\\bper\\s+)\\s*(?:mo|month|yr|year|week|wk|hr|hour))?\\b",
+      "\\b\\d[\\d,]*(?:\\.\\d+)?\\s*(?:k|lakh|lac|cr|crore)?\\s*(?:ka\\s+)?(?:budget|tak)\\b"
+    ],
+    "vague": [
+      "rate\\s+batao",
+      "quote\\s+batao",
+      "cheap",
+      "affordable",
+      "low budget"
+    ],
+    "question": "What is your budget for editing and production?"
+  }
+]

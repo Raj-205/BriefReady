@@ -1,0 +1,244 @@
+[
+  {
+    "id": "purpose",
+    "label": "Deliverable & Purpose",
+    "priority": "Blocker",
+    "briefKey": "Deliverable",
+    "patterns": [
+      "\\b(build|create|make|develop|need|want)\\b[^.!?\\n]{0,80}?\\b(cross[-\\s]?platform\\s+mobile\\s+app|mobile\\s+app|app)\\b[^.!?\\n]{0,80}?(?=\\s*,\\s*(?:target|budget|timeline|launch|deadline)\\b|[.!?\\n]|$)",
+      "\\b(?:food\\s+delivery|delivery|fitness|loan|booking|ecommerce)\\s+(?:mobile\\s+)?app\\b",
+      "\\bapp\\s+(?:for|to)\\s+[^.,!?\\n]+?(?=\\s*,\\s*(?:target|budget|timeline|launch|deadline)\\b|[.,!?\\n]|$)",
+      "\\b(?:ek\\s+)?app\\s+banwani\\b"
+    ],
+    "vague": [
+      "some app",
+      "an app idea"
+    ],
+    "question": "What core problem should the app solve and who are its target users?"
+  },
+  {
+    "id": "platforms",
+    "label": "Target Platforms",
+    "priority": "Blocker",
+    "briefKey": "Platforms",
+    "patterns": [
+      "\\bandroid\\s*(?:and|&|\\+|/|,)\\s*ios\\b",
+      "\\bios\\s*(?:and|&|\\+|/|,)\\s*android\\b",
+      "\\b(android|ios|react\\s*native|flutter|cross[-\\s]?platform)\\b"
+    ],
+    "vague": [
+      "all phones",
+      "mobile devices"
+    ],
+    "question": "Should the app target Android, iOS, or both platforms?"
+  },
+  {
+    "id": "screens",
+    "label": "Screens & User Flows",
+    "priority": "Blocker",
+    "briefKey": "Screens",
+    "patterns": [
+      "\\b\\d+[-\\s]+screens?\\b",
+      "\\b(login|home|profile|cart|dashboard|onboarding|checkout|booking)\\s+screen\\b"
+    ],
+    "vague": [
+      "few screens",
+      "some screens",
+      "basic screens"
+    ],
+    "question": "Which exact screens and navigation flows are required?"
+  },
+  {
+    "id": "features",
+    "label": "Core Features",
+    "priority": "Blocker",
+    "briefKey": "Features",
+    "patterns": [
+      "\\b(user\\s+login|login|otp|authentication|razorpay|stripe|online\\s+payments?|order\\s+tracking|fleet\\s+tracking|tracking|admin\\s+panel|gps|chat|table\\s+booking|book\\s+tables)\\b"
+    ],
+    "vague": [
+      "all features",
+      "like other apps",
+      "standard app features"
+    ],
+    "question": "Which specific features (authentication, payments, maps, chat, etc.) must be built?"
+  },
+  {
+    "id": "backend",
+    "label": "Backend & API",
+    "priority": "Blocker",
+    "briefKey": "Backend & API",
+    "patterns": [
+      "\\brest\\s+api\\s+(?:ready|available|exists|built)\\b",
+      "\\b(existing|have\\s+an?|new)\\s+(?:rest\\s+)?(api|backend|server|firebase|supabase)\\b",
+      "\\b(firebase|supabase)\\b"
+    ],
+    "vague": [
+      "manage data",
+      "save user info"
+    ],
+    "question": "Is there an existing backend/API, or do we need to build and host one?"
+  },
+  {
+    "id": "accounts",
+    "label": "App Store Accounts",
+    "priority": "Blocker",
+    "briefKey": "Store Accounts",
+    "patterns": [
+      "\\b(have|own)\\b[^.\\n]{0,30}\\b(play\\s+console|play\\s+store|app\\s+store|developer\\s+account)\\b"
+    ],
+    "vague": [
+      "publish it",
+      "put on store"
+    ],
+    "question": "Who owns and will provide access to the Google Play Console / Apple Developer accounts?"
+  },
+  {
+    "id": "content",
+    "label": "Content & Copy Owner",
+    "priority": "Important",
+    "briefKey": "Content",
+    "patterns": [
+      "\\bi\\s+will\\s+(?:send|provide|share)\\s+[^.,\\n]+"
+    ],
+    "vague": [
+      "content later",
+      "details soon"
+    ],
+    "question": "Who provides app copy, icons, images, and legal pages (privacy policy), and by when?"
+  },
+  {
+    "id": "design",
+    "label": "Design & UI References",
+    "priority": "Important",
+    "briefKey": "Design",
+    "patterns": [
+      "(?:like|similar to)\\s+https?://\\S+",
+      "\\b(figma|design\\s*system|wireframes?)\\b"
+    ],
+    "vague": [
+      "modern",
+      "clean",
+      "simple",
+      "sleek"
+    ],
+    "question": "Can you share Figma files or 2–3 reference apps whose look and flow you like?"
+  },
+  {
+    "id": "push",
+    "label": "Push Notifications",
+    "priority": "Nice",
+    "briefKey": "Notifications",
+    "patterns": [
+      "\\bpush\\s+notifications?\\b"
+    ],
+    "vague": [
+      "alerts",
+      "updates"
+    ],
+    "question": "Do you need push notifications, and what events should trigger them?"
+  },
+  {
+    "id": "timeline",
+    "label": "Delivery Pace & Milestones",
+    "priority": "Important",
+    "briefKey": "Timeline",
+    "patterns": [
+      "\\b(in|within)\\s+\\d+\\s+(days|weeks|months)\\b",
+      "\\b(?:weekly\\s+)?milestones?\\b"
+    ],
+    "vague": [
+      "jaldi(?:\\s+se)?",
+      "turant",
+      "fatafat",
+      "quickly",
+      "fast",
+      "asap",
+      "urgent",
+      "soon",
+      "(?:timeline\\s+)?\\d+\\s*(?:days?|din(?:\\s+me|\\s+mein)?|weeks?|hafta|hafte|months?|mahine)"
+    ],
+    "question": "What review milestones and build drops do you expect during development?"
+  },
+  {
+    "id": "deadline",
+    "label": "Exact Launch Date",
+    "priority": "Blocker",
+    "briefKey": "Deadline",
+    "patterns": [
+      "\\b\\d{1,2}(?:st|nd|rd|th)?\\s+(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*(?:,?\\s*\\d{4})?\\b",
+      "\\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\\s+\\d{1,2}(?:st|nd|rd|th)?(?:,?\\s*\\d{4})?\\b",
+      "\\b\\d{4}-\\d{2}-\\d{2}\\b",
+      "\\b(in|within)\\s+\\d+\\s+(days|weeks)\\b"
+    ],
+    "vague": [
+      "(?:target\\s+)?\\bQ[1-4]\\s*20\\d{2}\\b",
+      "(?:launch\\s+)?before\\s+[a-z0-9\\s]{2,25}",
+      "(?:diwali|holi|eid|christmas|new\\s+year|[a-z]+)\\s+se\\s+pehle",
+      "(?:by\\s+)?(?:this|next)\\s+(?:weekend|week|month|monday|tuesday|wednesday|thursday|friday|saturday|sunday)(?:\\s+tak)?",
+      "(?:is|iss|agle|agla)\\s+(?:hafta|hafte|week|mahine|month)(?:\\s+tak)?",
+      "(?:by\\s+)?end\\s+of\\s+(?:the\\s+)?(?:week|month|year)(?:\\s+(?:me|mein|tak))?",
+      "\\b(?:timeline\\s+)?\\d+\\s*(?:days?|din(?:\\s+me|\\s+mein)?|weeks?|hafta|hafte|months?|mahine)(?:\\s+(?:me|mein|tak))?\\b",
+      "jaldi(?:\\s+se)?",
+      "turant",
+      "fatafat",
+      "quickly",
+      "asap",
+      "soon",
+      "urgent",
+      "before\\s+diwali"
+    ],
+    "question": "What is the exact target release date?"
+  },
+  {
+    "id": "approval",
+    "label": "Approval & Definition of Done",
+    "priority": "Blocker",
+    "briefKey": "Approval",
+    "patterns": [
+      "\\b(?:pm|cto|ceo|client)?\\s*(?:approved\\s+by|sign[-\\s]?off)\\s*(?:by\\s+[^.,\\n]+)?",
+      "\\b(?:approved\\s+by|sign[-\\s]?off)\\s+[^.,\\n]+",
+      "\\bdone\\s+(when|means)\\s+[^.\\n]+"
+    ],
+    "vague": [
+      "looks good",
+      "final check"
+    ],
+    "question": "Who tests the beta build and gives final sign-off?"
+  },
+  {
+    "id": "budget",
+    "label": "Budget Range",
+    "priority": "Important",
+    "briefKey": "Budget",
+    "patterns": [
+      "(?:₹|rs\\.?\\s*|inr\\s*|\\$|€|£)\\s*\\d[\\d,]*(?:\\.\\d+)?\\s*(?:k|lakh|lac|cr|crore)?(?:\\s*(?:/|\\bper\\s+)\\s*(?:mo|month|yr|year|week|wk|hr|hour))?\\b",
+      "\\b\\d[\\d,]*(?:\\.\\d+)?\\s*(?:k|lakh|lac|cr|crore)?\\s*(?:inr|usd|rs\\.?|rupees|dollars)(?:\\s*(?:/|\\bper\\s+)\\s*(?:mo|month|yr|year|week|wk|hr|hour))?\\b",
+      "\\b(?:budget|rate|cost|price|paisa|kharcha)\\s*(?:is|hai|h|:|-)?\\s*\\d[\\d,]*(?:\\.\\d+)?\\s*(?:k|lakh|lac|cr|crore)?(?:\\s*(?:/|\\bper\\s+)\\s*(?:mo|month|yr|year|week|wk|hr|hour))?\\b",
+      "\\b\\d[\\d,]*(?:\\.\\d+)?\\s*(?:k|lakh|lac|cr|crore)?\\s*(?:ka\\s+)?(?:budget|tak)\\b"
+    ],
+    "vague": [
+      "rate\\s+batao",
+      "quote\\s+batao",
+      "cheap",
+      "affordable",
+      "low budget"
+    ],
+    "question": "What is your budget range for building and publishing the app?"
+  },
+  {
+    "id": "maintenance",
+    "label": "Post-Launch Maintenance",
+    "priority": "Nice",
+    "briefKey": "Maintenance",
+    "patterns": [
+      "\\bmaintenance\\s+for\\s+\\d+\\s+\\w+\\b",
+      "\\b(retainer|ongoing\\s+support)\\b"
+    ],
+    "vague": [
+      "support later",
+      "future updates"
+    ],
+    "question": "Who will maintain OS updates, bug fixes, and store releases after launch?"
+  }
+]
